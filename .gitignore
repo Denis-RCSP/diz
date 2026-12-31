@@ -1,0 +1,15 @@
+# ambiente Python local
+.venv/
+__pycache__/
+*.pyc
+
+# caches e gravações
+.cache/
+*.wav
+
+# node
+node_modules/
+
+# sistema / editores
+.DS_Store
+*.swp
